@@ -242,11 +242,7 @@ function About() {
             {profile.about.map((paragraph) => (
               <p key={paragraph.slice(0, 24)}>{paragraph}</p>
             ))}
-            <p className="about__meta">
-              {profile.institution}
-              <span aria-hidden="true"> · </span>
-              {profile.location}
-            </p>
+            <p className="about__meta">{profile.institution}</p>
           </div>
           <aside className="facts reveal" data-delay="2">
             <p className="mono facts__label">At a glance</p>
