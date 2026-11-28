@@ -237,8 +237,8 @@ export const certifications = [
 
 export const memberships = [
   {
-    title: "IEEE — Student Member",
-    detail: "Membership no. 102606191",
+    title: "IEEE",
+    detail: "Student Member",
   },
   {
     title: "IEEE Industry Applications Society",
