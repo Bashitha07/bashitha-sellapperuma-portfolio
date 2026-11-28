@@ -3,7 +3,7 @@ export const profile = {
   firstName: "Bashitha",
   lastName: "Sellapperuma",
   role: "Computer Systems Engineer",
-  degree: "B.Sc. (Hons) Computer Systems Engineering",
+  degree: "B.Sc. (Hons) in Computer Systems Engineering",
   institution: "Sri Lanka Institute of Information Technology (SLIIT)",
   location: "Piliyandala, Colombo, Sri Lanka",
   email: "bashithasellapperuma07@gmail.com",
@@ -21,7 +21,7 @@ export const profile = {
 
 export const facts = [
   { label: "Based in", value: "Colombo, Sri Lanka" },
-  { label: "Reading", value: "B.Sc. (Hons) CSE, SLIIT" },
+  { label: "Degree", value: "B.Sc. (Hons) in Computer Systems Engineering, SLIIT" },
   { label: "Graduating", value: "September 2028" },
   { label: "Focus", value: "Embedded · Digital · Control" },
 ];
@@ -204,7 +204,7 @@ export const projects: Project[] = [
 export const education = [
   {
     period: "2024 — 2028 (expected)",
-    title: "B.Sc. (Hons) Computer Systems Engineering",
+    title: "B.Sc. (Hons) in Computer Systems Engineering",
     place: "Sri Lanka Institute of Information Technology (SLIIT)",
     note: "Embedded systems, digital design, control theory, parallel architecture, networking and software engineering.",
   },
