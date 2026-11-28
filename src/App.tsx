@@ -245,7 +245,7 @@ function About() {
             <p className="about__meta">
               {profile.institution}
               <span aria-hidden="true"> · </span>
-              Piliyandala, Colombo
+              {profile.location}
             </p>
           </div>
           <aside className="facts reveal" data-delay="2">
