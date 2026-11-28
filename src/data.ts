@@ -251,18 +251,45 @@ export const languages = [
   { name: "English", level: "Professional working proficiency" },
 ];
 
-export const references = [
+type ReferenceDetail = { label: string; value: string; href?: string };
+
+type Reference = {
+  name: string;
+  role: string;
+  org: string;
+  details: ReferenceDetail[];
+};
+
+export const references: Reference[] = [
   {
     name: "Mr. Thisara Kasun Pushpasiri",
     role: "Assistant Director — Information Technology",
     org: "Data Protection Authority of Sri Lanka",
-    meta: ["BSc (ICT), MBA, LL.B., AAL, CCHRM, MCS", "+94 71 636 2125"],
+    details: [
+      {
+        label: "Qualifications",
+        value: "BSc (ICT), MBA, LL.B., AAL (Apprenticeship), CCHRM, MCS",
+      },
+      {
+        label: "Office",
+        value: "2nd Floor, Block 2, BMICH, Bauddhaloka Mawatha, Colombo 07",
+      },
+      { label: "Tel", value: "+94 11 266 9602", href: "tel:+94112669602" },
+      { label: "Mobile", value: "+94 71 636 2125", href: "tel:+94716362125" },
+    ],
   },
   {
     name: "Mr. Dinith Primal",
-    role: "Lecturer, Department of Computer Systems Engineering",
-    org: "Sri Lanka Institute of Information Technology (SLIIT)",
-    meta: ["+94 76 675 7270", "dinith.p@sliit.lk"],
+    role: "Lecturer",
+    org: "Department of Computer Systems Engineering, Faculty of Computing, SLIIT",
+    details: [
+      {
+        label: "Institution",
+        value: "Sri Lanka Institute of Information Technology (SLIIT)",
+      },
+      { label: "Mobile", value: "+94 76 675 7270", href: "tel:+94766757270" },
+      { label: "Email", value: "dinith.p@sliit.lk", href: "mailto:dinith.p@sliit.lk" },
+    ],
   },
 ];
 
