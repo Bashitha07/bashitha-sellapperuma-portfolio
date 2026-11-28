@@ -518,7 +518,7 @@ function Contact() {
             </a>
             <div className="contact__item">
               <span className="mono">Location</span>
-              Colombo, Sri Lanka
+              Piliyandala, Colombo
             </div>
           </div>
         </div>

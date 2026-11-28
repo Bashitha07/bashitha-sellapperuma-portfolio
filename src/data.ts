@@ -5,7 +5,7 @@ export const profile = {
   role: "Computer Systems Engineer",
   degree: "B.Sc. (Hons) in Computer Systems Engineering",
   institution: "Sri Lanka Institute of Information Technology (SLIIT)",
-  location: "Colombo, Sri Lanka",
+  location: "Piliyandala, Colombo",
   email: "bashithasellapperuma07@gmail.com",
   phone: "+94 76 840 9814",
   phoneHref: "+94768409814",
@@ -20,7 +20,7 @@ export const profile = {
 };
 
 export const facts = [
-  { label: "Based in", value: "Colombo, Sri Lanka" },
+  { label: "Based in", value: "Piliyandala, Colombo" },
   { label: "Degree", value: "B.Sc. (Hons) in Computer Systems Engineering, SLIIT" },
   { label: "Graduating", value: "September 2028" },
   { label: "Focus", value: "Embedded · Digital · Control" },
