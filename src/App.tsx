@@ -472,11 +472,16 @@ function References() {
               <p className="ref__name">{reference.name}</p>
               <p className="ref__role">{reference.role}</p>
               <p className="ref__org">{reference.org}</p>
-              <ul className="ref__meta mono">
-                {reference.meta.map((line) => (
-                  <li key={line}>{line}</li>
+              <dl className="ref__details">
+                {reference.details.map((detail) => (
+                  <div className="ref__detail" key={detail.label}>
+                    <dt className="mono">{detail.label}</dt>
+                    <dd>
+                      {detail.href ? <a href={detail.href}>{detail.value}</a> : detail.value}
+                    </dd>
+                  </div>
                 ))}
-              </ul>
+              </dl>
             </article>
           ))}
         </div>

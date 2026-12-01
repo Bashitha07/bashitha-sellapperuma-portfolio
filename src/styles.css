@@ -1209,16 +1209,43 @@ dd {
   margin-top: 2px;
 }
 
-.ref__meta {
+.ref__details {
   margin-top: 16px;
   padding-top: 14px;
   border-top: 1px solid var(--line);
   display: grid;
-  gap: 5px;
+  gap: 10px;
+}
+
+.ref__detail {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+}
+
+.ref__detail dt {
+  color: var(--muted);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ref__detail dd {
   color: var(--dim);
-  font-size: 0.66rem;
-  text-transform: none;
-  letter-spacing: 0.02em;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.ref__detail dd a {
+  color: var(--dim);
+  border-bottom: 1px solid var(--line);
+}
+
+.ref__detail dd a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 /* ---------- contact ---------- */
