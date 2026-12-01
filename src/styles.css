@@ -868,7 +868,7 @@ dd {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
   gap: 18px;
 }
 
@@ -1168,7 +1168,7 @@ dd {
 
 .refs {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
   gap: 18px;
 }
 
@@ -1219,8 +1219,8 @@ dd {
 
 .ref__detail {
   display: grid;
-  grid-template-columns: 96px minmax(0, 1fr);
-  gap: 12px;
+  grid-template-columns: minmax(96px, max-content) minmax(0, 1fr);
+  gap: 14px;
   align-items: baseline;
 }
 
@@ -1541,6 +1541,15 @@ a.contact__item:hover {
   .ref,
   .panel {
     padding: 20px;
+  }
+
+  .ref__detail {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .ref__detail dt {
+    font-size: 0.58rem;
   }
 
   .contact__grid {
