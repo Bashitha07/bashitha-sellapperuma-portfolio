@@ -14,7 +14,7 @@ export const profile = {
   summary:
     "Computer Systems Engineering undergraduate at SLIIT focused on developing, optimising and securing hardware and software systems.",
   about: [
-    "I work across the whole stack of a physical system — mathematical modelling, circuit simulation, PCB layout and bare-metal firmware — and I care about the point where the abstraction stops holding up.",
+    "I work across the whole stack of a physical system: mathematical modelling, circuit simulation, PCB layout and bare-metal firmware. I care about the point where the abstraction stops holding up.",
     "My foundation runs through embedded systems, digital design, control theory, parallel computing and software engineering. Recent work includes an ATmega328P traffic controller written entirely in AVR Assembly, a closed-loop PID ball-on-beam rig built around an ESP32 and a time-of-flight sensor, and a 0011 sequence detector taken from Mealy FSM to a two-layer PCB.",
   ],
 };
@@ -115,7 +115,7 @@ export const projects: Project[] = [
     title: "Ball-on-Beam Position Control System",
     course: "IE3034 · Control Systems Engineering",
     category: "Embedded & Control",
-    desc: "A real-time closed-loop PID prototype using an ESP32, a VL53L0X time-of-flight sensor and an MG996R servo — with transfer-function and state-space models derived, gains tuned in MATLAB/Simulink, and discrete-time PID firmware deployed to the target.",
+    desc: "A real-time closed-loop PID prototype using an ESP32, a VL53L0X time-of-flight sensor and an MG996R servo, with transfer-function and state-space models derived, gains tuned in MATLAB/Simulink, and discrete-time PID firmware deployed to the target.",
     tags: ["ESP32", "PID", "State-space", "VL53L0X", "Simulink"],
     href: "https://github.com/Bashitha07",
   },
@@ -163,7 +163,7 @@ export const projects: Project[] = [
     title: "Parallel Processing & Multiprocessor Architecture Analysis",
     course: "IE2064 · Advanced Computer Organization",
     category: "Software & Systems",
-    desc: "A Python simulation suite evaluating parallel execution models, memory-hierarchy bottlenecks, cache-coherence protocols and speedup trade-offs across multiprocessor configurations — packaged as a unified desktop GUI.",
+    desc: "A Python simulation suite evaluating parallel execution models, memory-hierarchy bottlenecks, cache-coherence protocols and speedup trade-offs across multiprocessor configurations, packaged as a unified desktop GUI.",
     tags: ["Python", "Cache coherence", "Bus contention", "Scheduling"],
     href: "https://github.com/Bashitha07/Design-and-Performance-Analysis-of-Parallel-Processing-and-Multiprocessor-Architectures",
   },
@@ -179,7 +179,7 @@ export const projects: Project[] = [
     title: "Automated Grocery Management System",
     course: "IE1004 · Computational Thinking & IoT",
     category: "Software & Systems",
-    desc: "Pantry+ — an IoT grocery management system tracking inventory in real time with weight sensors, raising low-stock and expiry alerts to cut household food waste.",
+    desc: "Pantry+ is an IoT grocery management system tracking inventory in real time with weight sensors, raising low-stock and expiry alerts to cut household food waste.",
     tags: ["IoT", "Sensors", "Inventory", "Alerts"],
     href: "https://github.com/Bashitha07/Automated-Grocery-Management-System",
   },
@@ -203,14 +203,14 @@ export const projects: Project[] = [
 
 export const education = [
   {
-    period: "2024 — 2028 (expected)",
+    period: "2024 to 2028 (expected)",
     title: "B.Sc. (Hons) in Computer Systems Engineering",
     place: "Sri Lanka Institute of Information Technology (SLIIT)",
     note: "Embedded systems, digital design, control theory, parallel architecture, networking and software engineering.",
   },
   {
     period: "2023 / 2024",
-    title: "G.C.E. Advanced Level — Physical Science",
+    title: "G.C.E. Advanced Level (Physical Science)",
     place: "Mahanama College, Colombo 03",
     note: "Combined Mathematics (B) · Physics (C) · Chemistry (S)",
   },
@@ -237,7 +237,7 @@ export const certifications = [
 
 export const memberships = [
   {
-    title: "IEEE — Student Member",
+    title: "IEEE Student Member",
     detail: "Membership no. 102606191",
   },
   {
@@ -263,7 +263,7 @@ export type Reference = {
 export const references: Reference[] = [
   {
     name: "Mr. Thisara Kasun Pushpasiri",
-    role: "Assistant Director — Information Technology",
+    role: "Assistant Director, Information Technology",
     org: "Data Protection Authority of Sri Lanka",
     details: [
       { label: "Qualifications", value: "BSc (ICT), MBA, LL.B., AAL (Apprenticeship), CCHRM, MCS" },

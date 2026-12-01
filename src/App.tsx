@@ -129,7 +129,7 @@ function Nav({ active }: { active: string }) {
   return (
     <header className={`nav${solid ? " nav--solid" : ""}`}>
       <div className="nav__inner">
-        <a className="brand" href="#top" aria-label="Bashitha Sellapperuma — back to top">
+        <a className="brand" href="#top" aria-label="Bashitha Sellapperuma, back to top">
           <span className="brand__mark">BS</span>
           <span className="brand__text">
             Bashitha<span className="brand__dim"> Sellapperuma</span>
@@ -171,7 +171,7 @@ function Hero() {
             <span className="hero__surname">{profile.lastName}</span>
           </h1>
           <p className="hero__lede reveal" data-delay="2">
-            I build systems from the logic gate up — embedded firmware, digital hardware and the
+            I build systems from the logic gate up: embedded firmware, digital hardware and the
             control loops that keep them honest.
           </p>
           <div className="hero__actions reveal" data-delay="3">
@@ -236,7 +236,7 @@ function About() {
   return (
     <section className="section" id="about">
       <div className="shell">
-        <SectionHead index="01" kicker="About" title="Engineering across the hardware–software seam." />
+        <SectionHead index="01" kicker="About" title="Engineering across the hardware and software seam." />
         <div className="about">
           <div className="about__body reveal">
             {profile.about.map((paragraph) => (
