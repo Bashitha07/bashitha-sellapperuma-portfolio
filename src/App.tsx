@@ -436,7 +436,7 @@ function Education() {
                   <li key={member.title}>
                     <span>
                       <strong>{member.title}</strong>
-                      <em>{member.detail}</em>
+                      {member.detail && <em>{member.detail}</em>}
                     </span>
                   </li>
                 ))}
