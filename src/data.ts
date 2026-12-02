@@ -9,7 +9,7 @@ export const profile = {
   email: "bashithasellapperuma07@gmail.com",
   phone: "+94 76 840 9814",
   phoneHref: "+94768409814",
-  linkedin: "https://www.linkedin.com/in/bashitha-sellapperuma",
+  linkedin: "https://www.linkedin.com/in/bashitha-sellapperuma-468043247/",
   github: "https://github.com/Bashitha07",
   summary:
     "Computer Systems Engineering undergraduate at SLIIT focused on developing, optimising and securing hardware and software systems.",
