@@ -666,14 +666,6 @@ dd {
   border-top: 1px solid var(--line);
 }
 
-.about__meta span {
-  display: block;
-}
-
-.about__meta span + span {
-  margin-top: 4px;
-}
-
 .facts {
   border: 1px solid var(--line);
   border-radius: 16px;
