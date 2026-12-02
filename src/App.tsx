@@ -243,9 +243,8 @@ function About() {
               <p key={paragraph.slice(0, 24)}>{paragraph}</p>
             ))}
             <p className="about__meta">
-              {profile.institution}
-              <span aria-hidden="true"> · </span>
-              {profile.location}
+              <span>{profile.institution}</span>
+              <span>{profile.location}</span>
             </p>
           </div>
           <aside className="facts reveal" data-delay="2">
