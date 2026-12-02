@@ -244,7 +244,6 @@ function About() {
             ))}
             <p className="about__meta">
               <span>{profile.institution}</span>
-              <span>{profile.location}</span>
             </p>
           </div>
           <aside className="facts reveal" data-delay="2">
