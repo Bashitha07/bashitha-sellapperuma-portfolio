@@ -233,6 +233,16 @@ export const certifications = [
     issuer: "MathWorks Training Services",
     href: "https://matlabacademy.mathworks.com/progress/share/certificate.html?id=5f6b480e-25e5-47f9-8584-1727efcc674f",
   },
+  {
+    title: "Networking Basics",
+    issuer: "Cisco Networking Academy",
+    href: "https://www.netacad.com/certificates/?issuanceId=128b1d6d-50ab-4e29-9f14-b137fbd802c3",
+  },
+  {
+    title: "Introduction to Generative AI",
+    issuer: "AWS Educate",
+    href: "https://www.credly.com/earner/earned/badge/2f3749dd-af05-481f-92be-de5870fcc34f",
+  },
 ];
 
 export const memberships: { title: string; detail?: string }[] = [
