@@ -186,11 +186,11 @@ function Hero() {
           <dl className="hero__stats reveal" data-delay="4">
             <div>
               <dt>Projects</dt>
-              <dd>12</dd>
+              <dd>{String(projects.length).padStart(2, "0")}</dd>
             </div>
             <div>
               <dt>Certifications</dt>
-              <dd>02</dd>
+              <dd>{String(certifications.length).padStart(2, "0")}</dd>
             </div>
             <div>
               <dt>IEEE member</dt>
