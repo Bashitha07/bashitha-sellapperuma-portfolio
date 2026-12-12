@@ -225,21 +225,25 @@ export const certifications = [
   {
     title: "MATLAB Onramp",
     issuer: "MathWorks Training Services",
+    id: "b53c821f-d57e-4ead-a436-35f45316d750",
     href: "https://matlabacademy.mathworks.com/progress/share/certificate.html?id=b53c821f-d57e-4ead-a436-35f45316d750",
   },
   {
     title: "Simulink Onramp",
     issuer: "MathWorks Training Services",
+    id: "5f6b480e-25e5-47f9-8584-1727efcc674f",
     href: "https://matlabacademy.mathworks.com/progress/share/certificate.html?id=5f6b480e-25e5-47f9-8584-1727efcc674f",
   },
   {
     title: "Networking Basics",
     issuer: "Cisco Networking Academy",
+    id: "128b1d6d-50ab-4e29-9f14-b137fbd802c3",
     href: "https://www.netacad.com/certificates/?issuanceId=128b1d6d-50ab-4e29-9f14-b137fbd802c3",
   },
   {
     title: "Introduction to Generative AI",
     issuer: "AWS Educate",
+    id: "2f3749dd-af05-481f-92be-de5870fcc34f",
     href: "https://www.credly.com/earner/earned/badge/2f3749dd-af05-481f-92be-de5870fcc34f",
   },
 ];

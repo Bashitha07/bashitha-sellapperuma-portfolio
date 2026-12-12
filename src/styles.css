@@ -1126,6 +1126,16 @@ dd {
   margin-top: 2px;
 }
 
+.panel__list .cert__id {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.02em;
+  color: var(--dim);
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
 .panel__list a {
   color: var(--text);
   transition: color 0.22s ease;

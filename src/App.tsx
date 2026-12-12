@@ -419,6 +419,7 @@ function Education() {
                       <span>
                         <strong>{cert.title}</strong>
                         <em>{cert.issuer}</em>
+                        <small className="cert__id">ID {cert.id}</small>
                       </span>
                       <ArrowIcon />
                     </a>
