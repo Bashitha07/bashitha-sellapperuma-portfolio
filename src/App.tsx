@@ -505,7 +505,8 @@ function Contact() {
             collaborative builds that need someone comfortable below the abstraction layer.
           </p>
           <a className="contact__mail" href={`mailto:${profile.email}`}>
-            {profile.email}
+            {profile.email.split("@")[0]}@<wbr />
+            {profile.email.split("@")[1]}
           </a>
           <div className="contact__grid">
             <a className="contact__item" href={`tel:${profile.phoneHref}`}>
