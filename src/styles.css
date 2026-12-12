@@ -1318,9 +1318,11 @@ dd {
   position: relative;
   display: inline-block;
   margin-top: 32px;
+  max-width: 100%;
   font-family: var(--font-display);
-  font-size: clamp(1.05rem, 2.6vw, 1.5rem);
+  font-size: clamp(0.92rem, 4.3vw, 1.5rem);
   letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
   color: var(--text);
   border-bottom: 1px solid rgba(255, 180, 87, 0.45);
   padding-bottom: 3px;

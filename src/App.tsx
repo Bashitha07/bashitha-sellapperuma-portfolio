@@ -194,7 +194,7 @@ function Hero() {
             </div>
             <div>
               <dt>IEEE member</dt>
-              <dd>Since 2024</dd>
+              <dd>Since 2026</dd>
             </div>
           </dl>
         </div>
