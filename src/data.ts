@@ -183,6 +183,14 @@ export const projects: Project[] = [
     href: "https://github.com/Bashitha07/Automated-Grocery-Management-System",
   },
   {
+    title: "Collaborative Workspace Platform",
+    course: "Self-directed · Full-stack",
+    category: "Software & Systems",
+    desc: "A multi-tenant team task workspace with a real-time Kanban board, stateless JWT auth through Supabase, a Java 21 Spring Boot backend with Spring Security, and Supabase PostgreSQL secured by row-level security policies and tamper-resistant audit triggers.",
+    tags: ["React 18", "Spring Boot", "Java 21", "Supabase", "PostgreSQL", "RLS"],
+    href: "https://github.com/Bashitha07/collaborative-workspace",
+  },
+  {
     title: "Momentum: Anti-Procrastination Focus App",
     course: "Self-directed · Full-stack",
     category: "Software & Systems",

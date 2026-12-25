@@ -320,7 +320,7 @@ function Projects() {
           <SectionHead
             index="03"
             kicker="Selected work"
-            title="Thirteen systems, built and measured."
+            title="Fourteen systems, built and measured."
             blurb="Coursework and self-directed builds from SLIIT, each taken through design, simulation and a working implementation."
           />
           <div className="filters reveal" role="tablist" aria-label="Filter projects">
