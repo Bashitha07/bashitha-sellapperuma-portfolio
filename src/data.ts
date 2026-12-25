@@ -183,6 +183,14 @@ export const projects: Project[] = [
     href: "https://github.com/Bashitha07/Automated-Grocery-Management-System",
   },
   {
+    title: "Momentum: Anti-Procrastination Focus App",
+    course: "Self-directed · Full-stack",
+    category: "Software & Systems",
+    desc: "A calm web app built to beat procrastination: 5-Min Ignition, Pomodoro and Deep Work timers behind a full-screen Distraction Shield, a Rule of 3 daily task limit, and a rule-based day planner that puts deadlines and energy peaks first. All tasks, sessions and plans stay in the browser with no backend.",
+    tags: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "localStorage"],
+    href: "https://github.com/Bashitha07/momentum",
+  },
+  {
     title: "Enterprise Network Design",
     course: "IE2004 · Computer Networks",
     category: "Networks",
